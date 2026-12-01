@@ -345,17 +345,20 @@ function package_install() {
             fi
 
             case "$PACKAGE_TOOL" in
+                pacman)
+                    pacman -S --noconfirm $p
+                    ;;
                 brew)
                     brew install -q $p
                     ;;
-                apt|pkg)
+                apt | apt-get | pkg)
                     if [ "$BUILD_VERBOSE" = "ON" ]; then
                         ${PACKAGE_TOOL} install -y -q $p
                     else
                         ${PACKAGE_TOOL} install -y -qq $p
                     fi
                     ;;
-                dnf|yum)
+                dnf | yum)
                     ${PACKAGE_TOOL} install -y $p
                     ;;
                 apk)
@@ -472,13 +475,19 @@ function get_system_info() {
             ;;
         CYGWIN*)
             os="Windows"
-            distro="windows"
+            distro="cygwin"
             version=$(uname -r)
             pkg_tool="choco"  # Chocolatey
             ;;
-        MINGW*|MSYS*)
+        MINGW*)
             os="Windows"
-            distro="windows"
+            distro="mingw"
+            version=$(uname -r)
+            pkg_tool="pacman"  # Chocolatey
+            ;;
+        MSYS*)
+            os="Windows"
+            distro="msys"
             version=$(uname -r)
             pkg_tool="pacman"  # Chocolatey
             ;;
