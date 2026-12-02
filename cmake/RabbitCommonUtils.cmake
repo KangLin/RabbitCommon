@@ -850,75 +850,45 @@ function(INSTALL_TARGET)
             message(WARNING "Don't find windeployqt in ${QT_INSTALL_DIR}/bin")
         endif()
         IF(MINGW)
-            if(QT_VERSION_MAJOR VERSION_LESS 6)
-                # windeployqt 分发时，是根据是否 strip 来判断是否是 DEBUG 版本,而用 mingw 编译时,qt 没有自动 strip
-                add_custom_command(TARGET ${PARA_NAME} POST_BUILD
-                    COMMAND strip "$<TARGET_FILE:${PARA_NAME}>"
-                    )
-                # #注意 需要把 ${QT_INSTALL_DIR}/bin 加到环境变量PATH中
-                # add_custom_command(TARGET ${PARA_NAME} POST_BUILD
-                #     COMMAND ${CMAKE_COMMAND} -E echo "Exec windeployqt for ${PARA_NAME}"
-                #     COMMAND "${WINDEPLOYQT_EXECUTABLE}"
-                #         #--compiler-runtime # 因为已用了 include(InstallRequiredSystemLibraries)
-                #         --verbose 7 ${PARA_DEPLOYQT}
-                #         --no-quick-import
-                #         --dir "${CMAKE_BINARY_DIR}/DependLibraries"
-                #         --libdir "${CMAKE_BINARY_DIR}/DependLibraries"
-                #         --plugindir "${CMAKE_BINARY_DIR}/DependLibraries"
-                #         "$<TARGET_FILE:${PARA_NAME}>"
-                #     )
-                string(CONFIGURE [[
-                    message(STATUS "Exec windeployqt for @PARA_NAME@ ......")
-                    execute_process(
-                        COMMAND "@WINDEPLOYQT_EXECUTABLE@"
-                            #--compiler-runtime # 因为已用了 include(InstallRequiredSystemLibraries)
-                            --verbose 7 @PARA_DEPLOYQT@
-                            --no-quick-import
-                            --dir "@CMAKE_BINARY_DIR@/DependLibraries"
-                            --libdir "@CMAKE_BINARY_DIR@/DependLibraries"
-                            --plugindir "@CMAKE_BINARY_DIR@/DependLibraries"
-                            "$<TARGET_FILE:@PARA_NAME@>"
-                    )
-                    ]] code_windeployqt @ONLY)
-                INSTALL(CODE ${code_windeployqt}
-                    COMPONENT ${PARA_COMPONENT_DEPEND_LIBRARY}
-                )
-            endif()
-        ELSE(MINGW)
-            # #注意 需要把 ${QT_INSTALL_DIR}/bin 加到环境变量PATH中
-            # add_custom_command(TARGET ${PARA_NAME} POST_BUILD
-            #     COMMAND ${CMAKE_COMMAND} -E echo "Exec windeployqt for ${PARA_NAME}"
-            #     COMMAND "${WINDEPLOYQT_EXECUTABLE}"
-            #         #--compiler-runtime # 因为已用了 include(InstallRequiredSystemLibraries)
-            #         --verbose 7
-            #         --no-quick-import
-            #         --dir "${CMAKE_BINARY_DIR}/DependLibraries"
-            #         --libdir "${CMAKE_BINARY_DIR}/DependLibraries"
-            #         --plugindir "${CMAKE_BINARY_DIR}/DependLibraries"
-            #         "$<TARGET_FILE:${PARA_NAME}>"
-            #     )
-            string(CONFIGURE [[
-                message(STATUS "Exec windeployqt for @PARA_NAME@ ......")
-                execute_process(
-                    COMMAND "@WINDEPLOYQT_EXECUTABLE@"
-                        #--compiler-runtime # 因为已用了 include(InstallRequiredSystemLibraries)
-                        --verbose 7 @PARA_DEPLOYQT@
-                        --no-quick-import
-                        --dir "@CMAKE_BINARY_DIR@/DependLibraries"
-                        --libdir "@CMAKE_BINARY_DIR@/DependLibraries"
-                        --plugindir "@CMAKE_BINARY_DIR@/DependLibraries"
-                        "$<TARGET_FILE:@PARA_NAME@>"
-                )
-                ]] code_windeployqt @ONLY)
-            INSTALL(CODE ${code_windeployqt}
-                COMPONENT ${PARA_COMPONENT_DEPEND_LIBRARY}
+            # windeployqt 分发时，是根据是否 strip 来判断是否是 DEBUG 版本,而用 mingw 编译时,qt 没有自动 strip
+            add_custom_command(TARGET ${PARA_NAME} POST_BUILD
+                COMMAND strip "$<TARGET_FILE:${PARA_NAME}>"
             )
         ENDIF(MINGW)
+
+        # #注意 需要把 ${QT_INSTALL_DIR}/bin 加到环境变量PATH中
+        # add_custom_command(TARGET ${PARA_NAME} POST_BUILD
+        #     COMMAND ${CMAKE_COMMAND} -E echo "Exec windeployqt for ${PARA_NAME}"
+        #     COMMAND "${WINDEPLOYQT_EXECUTABLE}"
+        #         #--compiler-runtime # 因为已用了 include(InstallRequiredSystemLibraries)
+        #         --verbose 7
+        #         --no-quick-import
+        #         --dir "${CMAKE_BINARY_DIR}/DependLibraries"
+        #         --libdir "${CMAKE_BINARY_DIR}/DependLibraries"
+        #         --plugindir "${CMAKE_BINARY_DIR}/DependLibraries"
+        #         "$<TARGET_FILE:${PARA_NAME}>"
+        #     )
+        string(CONFIGURE [[
+            message(STATUS "Exec windeployqt for @PARA_NAME@ ......")
+            execute_process(
+                COMMAND "@WINDEPLOYQT_EXECUTABLE@"
+                #--compiler-runtime # 因为已用了 include(InstallRequiredSystemLibraries)
+                --verbose 7 @PARA_DEPLOYQT@
+                --no-quick-import
+                --dir "@CMAKE_BINARY_DIR@/DependLibraries"
+                --libdir "@CMAKE_BINARY_DIR@/DependLibraries"
+                --plugindir "@CMAKE_BINARY_DIR@/DependLibraries"
+                "$<TARGET_FILE:@PARA_NAME@>"
+            )
+        ]] code_windeployqt @ONLY)
+        INSTALL(CODE ${code_windeployqt}
+            COMPONENT ${PARA_COMPONENT_DEPEND_LIBRARY}
+        )
 
         if(PARA_ISEXE AND RABBIT_ENABLE_INSTALL_QT)
             INSTALL(DIRECTORY "${CMAKE_BINARY_DIR}/DependLibraries/"
                 DESTINATION "${PARA_LIBRARY}"
-                COMPONENT ${PARA_COMPONENT_DEPEND_LIBRARY})
+                    COMPONENT ${PARA_COMPONENT_DEPEND_LIBRARY})
         endif()
     ENDIF()
 endfunction()
