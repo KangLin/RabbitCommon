@@ -50,9 +50,8 @@ namespace RabbitCommon {
  *       |    |- xml                               GetDirUserXml()
  *
  * System temp folder
- *       |- log
- *       |   |- ${ApplicationName}                 GetDirLog()
- *
+ *       |- ${ApplicationName}                     GetDirTemp()
+ *       |    |- log                               GetDirLog()
  *
  * Android:
  *    assets (The folder is only read)             GetDirApplicationInstallRoot()
@@ -94,12 +93,13 @@ class RABBITCOMMON_EXPORT CDir
 public:
     static CDir* Instance();
 
-    QString GetDirApplication();
+    [[nodiscard]] QString GetDirApplication();
     int SetDirApplication(const QString &szPath);
-    QString GetDirApplicationInstallRoot();
+    [[nodiscard]] QString GetDirApplicationInstallRoot();
     int SetDirApplicationInstallRoot(const QString &szPath);
-    QString GetDirConfig(bool bReadOnly = false);
-    QString GetDirLog();
+    [[nodiscard]] QString GetDirConfig(bool bReadOnly = false);
+    [[nodiscard]] QString GetDirLog();
+    [[nodiscard]] QString GetDirTemp();
     /*!
      * Get data directory
      * \param bReadOnly
@@ -109,7 +109,7 @@ public:
      *   - [GNU installation Directories in cmake](https://cmake.org/cmake/help/latest/module/GNUInstallDirs.html#module:GNUInstallDirs)
      *   - [GNU installation Directories](https://www.gnu.org/prep/standards/html_node/Directory-Variables.html)
      */
-    QString GetDirData(bool bReadOnly = false);
+    [[nodiscard]] QString GetDirData(bool bReadOnly = false);
     /*!
      * \brief GetDirDocument
      * \param szProjectName: project name
@@ -120,39 +120,39 @@ public:
      *   - [GNU installation Directories in cmake](https://cmake.org/cmake/help/latest/module/GNUInstallDirs.html#module:GNUInstallDirs)
      *   - [GNU installation Directories](https://www.gnu.org/prep/standards/html_node/Directory-Variables.html)
      */
-    QString GetDirDocument(QString szProjectName = QString(),
-                           bool bReadOnly = false);
-    QString GetDirDatabase(bool bReadOnly = false);
-    QString GetDirDatabaseFile(const QString &szFile = QString(),
-                               bool bReadOnly = false);
-    QString GetDirApplicationXml(bool bReadOnly = false);
-    QString GetDirIcons(bool bReadOnly = false);
+    [[nodiscard]] QString GetDirDocument(QString szProjectName = QString(),
+                                         bool bReadOnly = false);
+    [[nodiscard]] QString GetDirDatabase(bool bReadOnly = false);
+    [[nodiscard]] QString GetDirDatabaseFile(const QString &szFile = QString(),
+                                             bool bReadOnly = false);
+    [[nodiscard]] QString GetDirApplicationXml(bool bReadOnly = false);
+    [[nodiscard]] QString GetDirIcons(bool bReadOnly = false);
     /*!
      * \see cmake/Translations.cmake
      * \see CTools::InstallTranslator
      */
-    QString GetDirTranslations(QString szPrefix = QString());
-    QString GetDirPluginsTranslation(QString szDir = "plugins");
-    QString GetDirPlugins(const QString &szDir = "");
-    QString GetFileApplicationConfigure(bool bReadOnly = false);
+    [[nodiscard]] QString GetDirTranslations(QString szPrefix = QString());
+    [[nodiscard]] QString GetDirPluginsTranslation(QString szDir = "plugins");
+    [[nodiscard]] QString GetDirPlugins(const QString &szDir = "");
+    [[nodiscard]] QString GetFileApplicationConfigure(bool bReadOnly = false);
 
-    QString GetDirUserDocument();
+    [[nodiscard]] QString GetDirUserDocument();
     /*!
      * \brief Set user document directory
      * \param szPath: If is empty, set system user document
      */
     int SetDirUserDocument(QString szPath = QString());
-    QString GetDirUserConfig();
-    QString GetDirUserData();
-    QString GetDirUserDatabase();
-    QString GetDirUserDatabaseFile(const QString &szFile = QString());
-    QString GetDirUserXml();
-    QString GetDirUserImage();
-    QString GetFileUserConfigure();
+    [[nodiscard]] QString GetDirUserConfig();
+    [[nodiscard]] QString GetDirUserData();
+    [[nodiscard]] QString GetDirUserDatabase();
+    [[nodiscard]] QString GetDirUserDatabaseFile(const QString &szFile = QString());
+    [[nodiscard]] QString GetDirUserXml();
+    [[nodiscard]] QString GetDirUserImage();
+    [[nodiscard]] QString GetFileUserConfigure();
 
-    static int CopyDirectory(const QString &fromDir,
-                      const QString &toDir,
-                      bool bCoverIfFileExists = true);
+    [[nodiscard]] static int CopyDirectory(const QString &fromDir,
+                                           const QString &toDir,
+                                           bool bCoverIfFileExists = true);
 
 private:
     CDir();

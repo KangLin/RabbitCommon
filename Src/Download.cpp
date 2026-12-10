@@ -8,6 +8,7 @@
 #include <QDir>
 #include <QLoggingCategory>
 #include <QNetworkProxyFactory>
+#include "RabbitCommonDir.h"
 
 namespace RabbitCommon {
 
@@ -112,11 +113,9 @@ int CDownload::DownloadFile(int nIndex, const QUrl &url, bool bRedirection)
             qCritical(log) << m_szError;
             return -3;
         }
-        QString szTmp
-                = QStandardPaths::writableLocation(QStandardPaths::TempLocation);
-        szTmp = szTmp + QDir::separator() + "Rabbit"
-                + QDir::separator() + qApp->applicationName()
-                + QDir::separator() + QString::number(nIndex);
+        QString szTmp = RabbitCommon::CDir::Instance()->GetDirTemp()
+                        + QDir::separator() + "Download"
+                        + QDir::separator() + QString::number(nIndex);
         QDir d;
         if(!d.exists(szTmp))
             d.mkpath(szTmp);

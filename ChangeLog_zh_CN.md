@@ -20,6 +20,7 @@
   - 增加更新条目接口
 - CDir
   - GetDirUserDocument(): 增加开发版本位置： ${DocumentRoot}/Rabbit/${ApplicationName}_dev
+  - 增加 GetDirTemp()
 - CMake
   - 增加 SaveTarget.cmake。用于　android　安装扩展库
   - 增加 Android.cmake

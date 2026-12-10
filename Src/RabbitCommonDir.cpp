@@ -26,7 +26,7 @@ CDir::CDir()
     QDir d;
     if(!d.exists(m_szDocumentPath))
         if(!d.mkpath(m_szDocumentPath))
-            qCritical(log) << "mkdir documents dir fail:" << m_szDocumentPath;
+            qCritical(log) << "Failed make documents path:" << m_szDocumentPath;
     
     m_szApplicationDir =  QCoreApplication::applicationDirPath();
     qDebug(log) << "Application dir:" << m_szApplicationDir;
@@ -86,7 +86,8 @@ QString CDir::GetDirConfig(bool bReadOnly)
     QDir d;
     if(!d.exists(szPath))
     {
-        d.mkpath(szPath);
+        if(!d.mkpath(szPath))
+            qCritical(log) << "Failed make path:" << szPath;
         //Todo: Copy assets:/etc to here.
         //CopyDirectory("assets:/etc", szPath);
     }
@@ -94,29 +95,35 @@ QString CDir::GetDirConfig(bool bReadOnly)
     szPath = GetDirApplicationInstallRoot() + QDir::separator() + "etc";
     QDir d;
     if(!d.exists(szPath))
-        d.mkpath(szPath);
+        if(!d.mkpath(szPath))
+            qCritical(log) << "Failed make path:" << szPath;
 #endif
+    return szPath;
+}
+
+QString CDir::GetDirTemp()
+{
+    QString szPath = QStandardPaths::writableLocation(QStandardPaths::TempLocation) +
+           QDir::separator() + QCoreApplication::applicationName();
+    QDir d;
+    if(!d.exists(szPath))
+        if(!d.mkpath(szPath))
+            qCritical(log) << "Failed make path:" << szPath;
     return szPath;
 }
 
 QString CDir::GetDirLog()
 {
     QString szPath;
-    szPath = QStandardPaths::writableLocation(QStandardPaths::TempLocation)
-             + QDir::separator() + "log"
-             + QDir::separator() + "Rabbit"
-             + QDir::separator() + QCoreApplication::applicationName();
-/*#if defined (Q_OS_ANDROID)
+#if defined (Q_OS_ANDROID)
     szPath = GetDirUserDocument() + QDir::separator() + "root" + QDir::separator() + "log";
-#elif defined(Q_OS_LINUX) || defined(Q_OS_UNIX)
-    szPath = "/var/log/" + QCoreApplication::applicationName();
 #else
-    szPath = GetDirApplicationInstallRoot() + QDir::separator() + "log";
-#endif*/
+    szPath = GetDirTemp() + QDir::separator() + "log";
+#endif
     QDir d;
     if(!d.exists(szPath))
         if(!d.mkpath(szPath))
-            qCritical(log) << "Make path fail:" << szPath;
+            qCritical(log) << "Failed make path:" << szPath;
     return szPath;
 }
 
@@ -139,7 +146,8 @@ QString CDir::GetDirData(bool bReadOnly)
     szPath = GetDirApplicationInstallRoot() + QDir::separator() + "share";
     QDir d;
     if(!d.exists(szPath))
-        d.mkpath(szPath);
+        if(!d.mkpath(szPath))
+            qCritical(log) << "Failed make path:" << szPath;
 #endif
     return szPath;
 }
@@ -157,7 +165,8 @@ QString CDir::GetDirDatabase(bool bReadOnly)
     QString szPath = GetDirData(bReadOnly) + QDir::separator() + "db";
     QDir d;
     if(!d.exists(szPath))
-        d.mkpath(szPath);
+        if(!d.mkpath(szPath))
+            qCritical(log) << "Failed make path:" << szPath;
     return szPath;
 }
 
@@ -173,7 +182,8 @@ QString CDir::GetDirApplicationXml(bool bReadOnly)
     QString szPath = GetDirConfig(bReadOnly) + QDir::separator() + "xml";
     QDir d;
     if(!d.exists(szPath))
-        d.mkpath(szPath);
+        if(!d.mkpath(szPath))
+            qCritical(log) << "Failed make path:" << szPath;
     return szPath;
 }
 
@@ -187,6 +197,10 @@ QString CDir::GetDirPlugins(const QString &szDir)
 #endif
     if(!szDir.isEmpty())
         szPath += QDir::separator() + szDir;
+    QDir d;
+    if(!d.exists(szPath))
+        if(!d.mkpath(szPath))
+            qCritical(log) << "Failed make path:" << szPath;
     return szPath;
 }
 
@@ -211,31 +225,28 @@ int CDir::SetDirUserDocument(QString szPath)
 
     QDir d;
     if(!d.exists(szPath))
-        d.mkpath(szPath);
+        if(!d.mkpath(szPath))
+            qCritical(log) << "Failed make path:" << szPath;
     return 0;
 }
 
 QString CDir::GetDirUserConfig()
 {
     QString szPath = GetDirUserDocument() + QDir::separator() + "etc";
-    
     QDir d;
     if(!d.exists(szPath))
-    {
-        d.mkpath(szPath);
-    }
+        if(!d.mkpath(szPath))
+            qCritical(log) << "Failed make path:" << szPath;
     return szPath;
 }
 
 QString CDir::GetDirUserData()
 {
     QString szPath = GetDirUserDocument() + QDir::separator() + "share";
-    
     QDir d;
     if(!d.exists(szPath))
-    {
-        d.mkpath(szPath);
-    }
+        if(!d.mkpath(szPath))
+            qCritical(log) << "Failed make path:" << szPath;
     return szPath;
 }
 
@@ -244,7 +255,8 @@ QString CDir::GetDirUserDatabase()
     QString szPath = GetDirUserData() + QDir::separator() + "db";
     QDir d;
     if(!d.exists(szPath))
-        d.mkpath(szPath);
+        if(!d.mkpath(szPath))
+            qCritical(log) << "Failed make path:" << szPath;
     return szPath;
 }
 
@@ -260,7 +272,8 @@ QString CDir::GetDirUserXml()
     QString szPath = GetDirUserData() + QDir::separator() + "xml";
     QDir d;
     if(!d.exists(szPath))
-        d.mkpath(szPath);
+        if(!d.mkpath(szPath))
+            qCritical(log) << "Failed make path:" << szPath;
     return szPath;
 }
 
@@ -269,7 +282,8 @@ QString CDir::GetDirUserImage()
     QString szPath = GetDirUserData() + QDir::separator() + "image";
     QDir d;
     if(!d.exists(szPath))
-        d.mkpath(szPath);
+        if(!d.mkpath(szPath))
+            qCritical(log) << "Failed make path:" << szPath;
     return szPath;
 }
 
@@ -283,12 +297,22 @@ QString CDir::GetDirTranslations(QString szPrefix)
     {
         szPath = GetDirData(true);
     }
-    return szPath + QDir::separator() + "translations";
+    szPath = szPath + QDir::separator() + "translations";
+    QDir d;
+    if(!d.exists(szPath))
+        if(!d.mkpath(szPath))
+            qCritical(log) << "Failed make path:" << szPath;
+    return szPath;
 }
 
 QString CDir::GetDirIcons(bool bReadOnly)
 {
-    return GetDirData(bReadOnly) + QDir::separator() + "icons";
+    QString szPath = GetDirData(bReadOnly) + QDir::separator() + "icons";
+    QDir d;
+    if(!d.exists(szPath))
+        if(!d.mkpath(szPath))
+            qCritical(log) << "Failed make path:" << szPath;
+    return szPath;
 }
 
 QString CDir::GetDirPluginsTranslation(QString szDir)

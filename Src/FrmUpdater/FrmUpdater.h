@@ -169,6 +169,7 @@ Q_SIGNALS:
 private:
     CFrmUpdater(QWidget *parent);
     ErrCode InitStateMachine();
+    QString GetFileDir();
     bool IsDownLoad();
     bool CheckFileSum(const QString &szFile);
     enum class RedirectCode {

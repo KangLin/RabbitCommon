@@ -20,6 +20,7 @@
   - Add update entries interface
 - CDir
   - GetDirUserDocument(): add development version, ${DocumentRoot}/Rabbit/${ApplicationName}_dev
+  - Add GetDirTemp()
 - CMake
   - Add SaveTarget.cmake
   - Add Android.cmake

@@ -329,11 +329,6 @@ void CFrmUpdater::slotDownloadFileFinished(const QString szFile)
     if(m_DownloadFile.isOpen())
         m_DownloadFile.close();
 
-    QString szTmp
-            = QStandardPaths::writableLocation(QStandardPaths::TempLocation);
-    szTmp = szTmp + QDir::separator() + "Rabbit"
-            + QDir::separator() + qApp->applicationName();
-
     QString szFileName(m_ConfigFile.szFileName);
     if(szFileName.isEmpty())
     {
@@ -341,7 +336,7 @@ void CFrmUpdater::slotDownloadFileFinished(const QString szFile)
     }
     if(szFileName.left(1) != "/" && szFileName.left(1) != "\\")
         szFileName = QDir::separator() + szFileName;
-    QString f = szTmp + szFileName;
+    QString f = GetFileDir() + szFileName;
     if(QFile::exists(f))
         QFile::remove(f);
 #if HAVE_TEST
@@ -797,7 +792,7 @@ CFrmUpdater::RedirectCode CFrmUpdater::GetRedirectFromFile(const QString& szFile
             file.szPackageName = f["package_name"].toString();
 
             QJsonArray urls = f["urls"].toArray();
-            foreach(auto u, urls)
+            for(const auto &u: urls)
             {
                 file.urls.append(u.toString());
             }
@@ -931,7 +926,7 @@ CFrmUpdater::ErrCode CFrmUpdater::GetConfigFromFile(const QString &szFile, CONFI
             file.szFileName = f["name"].toString();
 
         QJsonArray urls = f["urls"].toArray();
-        foreach(auto u, urls)
+        for(const auto &u : urls)
         {
             file.urls.append(u.toString());
         }
@@ -1355,6 +1350,17 @@ bool CFrmUpdater::CheckFileSum(const QString &szFile)
     return bSuccess;
 }
 
+QString CFrmUpdater::GetFileDir()
+{
+    QString szPath = RabbitCommon::CDir::Instance()->GetDirTemp()
+           + QDir::separator() + "Update";
+    QDir d;
+    if(!d.exists(szPath))
+        if(!d.mkpath(szPath))
+            qCritical(log) << "Failed make path:" << szPath;
+    return szPath;
+}
+
 /*!
  * \brief Check file is exist
  * \return 
@@ -1362,12 +1368,7 @@ bool CFrmUpdater::CheckFileSum(const QString &szFile)
 bool CFrmUpdater::IsDownLoad()
 {
     qDebug(log) << Q_FUNC_INFO;
-    QString szTmp
-            = QStandardPaths::writableLocation(QStandardPaths::TempLocation);
-    szTmp = szTmp + QDir::separator() + "Rabbit"
-            + QDir::separator() + qApp->applicationName();
-
-    QString szFile = szTmp + QDir::separator() + m_ConfigFile.szFileName;
+    QString szFile = GetFileDir() + QDir::separator() + m_ConfigFile.szFileName;
     m_DownloadFile.setFileName(szFile);
     return CheckFileSum(szFile);
 }
