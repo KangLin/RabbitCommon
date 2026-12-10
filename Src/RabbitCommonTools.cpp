@@ -534,6 +534,7 @@ QString CTools::Information()
     szInfo += tr("    - Configure path: ") + RabbitCommon::CDir::Instance()->GetDirConfig() + "\n";
     szInfo += tr("    - Configure file: ") + RabbitCommon::CDir::Instance()->GetFileApplicationConfigure() + "\n";
     szInfo += tr("    - Translations path: ") + RabbitCommon::CDir::Instance()->GetDirTranslations() + "\n";
+    szInfo += "    - " + tr("Temporary path:") + " " + RabbitCommon::CDir::Instance()->GetDirTemp() + "\n";
     szInfo += tr("    - Log path: ") + RabbitCommon::CDir::Instance()->GetDirLog() + "\n";
     szInfo += tr("    - Data path: ") + RabbitCommon::CDir::Instance()->GetDirData() + "\n";
     szInfo += tr("    - Icons path: ") + RabbitCommon::CDir::Instance()->GetDirIcons() + "\n";

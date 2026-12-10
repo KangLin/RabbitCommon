@@ -615,8 +615,8 @@ You can read files up to %1 MB.</source>
     </message>
     <message>
         <location filename="../../FrmUpdater/FrmUpdater.ui" line="196"/>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="446"/>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="631"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="441"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="626"/>
         <source>There is laster version</source>
         <translation type="unfinished"></translation>
     </message>
@@ -658,7 +658,7 @@ You can read files up to %1 MB.</source>
     <message>
         <location filename="../../FrmUpdater/FrmUpdater.ui" line="355"/>
         <location filename="../../FrmUpdater/FrmUpdater.cpp" line="230"/>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="728"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="723"/>
         <source>OK(&amp;O)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -674,22 +674,22 @@ You can read files up to %1 MB.</source>
     </message>
     <message>
         <location filename="../../FrmUpdater/FrmUpdater.cpp" line="316"/>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="481"/>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="497"/>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="560"/>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="619"/>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="640"/>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="686"/>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="996"/>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1132"/>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1146"/>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1167"/>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1184"/>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1209"/>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1225"/>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1327"/>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1336"/>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1344"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="476"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="492"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="555"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="614"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="635"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="681"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="991"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1127"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1141"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1162"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1179"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1204"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1220"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1322"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1331"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1339"/>
         <source>Failed:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -699,142 +699,142 @@ You can read files up to %1 MB.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="389"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="384"/>
         <source>%p% [%1/%2] time left: %4</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="481"/>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="619"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="476"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="614"/>
         <source>%2 process the file: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="497"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="492"/>
         <source>Configure file content error:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="561"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="556"/>
         <source>Don&apos;t find the urls in configure file:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="563"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="558"/>
         <source>Current version:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="564"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="559"/>
         <source>version:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="565"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="560"/>
         <source>min update version:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="640"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="635"/>
         <source>There is not files in the configure file </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="687"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="682"/>
         <source>The system or architecture is not exist in the configure file </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="716"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="711"/>
         <source>New version: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="718"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="713"/>
         <source>New architecture: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="720"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="715"/>
         <source>There is a new version, is it updated?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="755"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="750"/>
         <source>Open file fail</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="765"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="760"/>
         <source>Parse file %1 fail. It isn&apos;t configure file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="957"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="952"/>
         <source>Hide</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1010"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1005"/>
         <source>Failed: install %1. Please install it manually from the homepage.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1057"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1052"/>
         <source>Install</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1327"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1322"/>
         <source>Don&apos;t open download file </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1336"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1331"/>
         <source>Adds the characters in bytes to the cryptographic hash.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1344"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1339"/>
         <source>Md5sum is different.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1345"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1340"/>
         <source>Download file md5sum: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1347"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1342"/>
         <source>md5sum in Update configure file: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1126"/>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1140"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1121"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1135"/>
         <source>Please exec: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1132"/>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1146"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1127"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1141"/>
         <source>Open file with explore: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1168"/>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1210"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1163"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1205"/>
         <source>Open file %1 fail</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1184"/>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1225"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1179"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1220"/>
         <source>Execute</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="987"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="982"/>
         <source>The installer has started, Please close the application</source>
         <translation type="unfinished"></translation>
     </message>
@@ -859,147 +859,147 @@ You can read files up to %1 MB.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="395"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="390"/>
         <source>%p% - %1 of %2 downloaded - %3/s - time left: %4</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="958"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="953"/>
         <source>Downloading ......</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="972"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="967"/>
         <source>Installing update ......</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="996"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="991"/>
         <source>Open home page fail</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1059"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1054"/>
         <source>Install the package using the system&apos;s default installer</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1061"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1056"/>
         <source>Yes: Use the system&apos;s default installer (App stores), but some app stores might have bugs.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1062"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1057"/>
         <source>No: Install the program using a package manager</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1067"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1062"/>
         <source>Start the program after installation</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1389"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1390"/>
         <source>Close</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1390"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1391"/>
         <source>Is updating, be sure to close?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1668"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1669"/>
         <source>Configure file name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1673"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1674"/>
         <source>Configure file output content:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1674"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1675"/>
         <source>: content is version</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1675"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1676"/>
         <source>: content is file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1676"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1677"/>
         <source>: content is version and file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1681"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1682"/>
         <source>Package version</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1686"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1687"/>
         <source>Time</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1691"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1692"/>
         <source>Information</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1697"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1698"/>
         <source>Operating system</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1702"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1703"/>
         <source>Operating system version</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1707"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1708"/>
         <source>Architecture</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1712"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1713"/>
         <source>MD5 checksum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1716"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1717"/>
         <source>Package file, Is used to calculate md5sum</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1721"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1722"/>
         <source>Package name. it is used to uninstall</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1725"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1726"/>
         <source>File name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1730"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1731"/>
         <source>Package download urls</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1736"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1737"/>
         <source>Project home url</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1741"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1742"/>
         <source>Min update version</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1746"/>
+        <location filename="../../FrmUpdater/FrmUpdater.cpp" line="1747"/>
         <source>Set force flag</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1572,12 +1572,12 @@ You can read files up to %1 MB.</source>
 <context>
     <name>RabbitCommon::CDownload</name>
     <message>
-        <location filename="../../Download.cpp" line="168"/>
+        <location filename="../../Download.cpp" line="167"/>
         <source>The file doesn&apos;t exists: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../Download.cpp" line="418"/>
+        <location filename="../../Download.cpp" line="417"/>
         <source>Downloading %1% [%2/%3]</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1831,19 +1831,19 @@ You can read files up to %1 MB.</source>
     </message>
     <message>
         <location filename="../../RabbitCommonTools.cpp" line="512"/>
-        <location filename="../../RabbitCommonTools.cpp" line="581"/>
+        <location filename="../../RabbitCommonTools.cpp" line="582"/>
         <source>libCurl</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../RabbitCommonTools.cpp" line="514"/>
-        <location filename="../../RabbitCommonTools.cpp" line="583"/>
+        <location filename="../../RabbitCommonTools.cpp" line="584"/>
         <source>Version:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../RabbitCommonTools.cpp" line="515"/>
-        <location filename="../../RabbitCommonTools.cpp" line="584"/>
+        <location filename="../../RabbitCommonTools.cpp" line="585"/>
         <source>Supported protocols:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1864,13 +1864,13 @@ You can read files up to %1 MB.</source>
     </message>
     <message>
         <location filename="../../RabbitCommonTools.cpp" line="534"/>
-        <location filename="../../RabbitCommonTools.cpp" line="545"/>
+        <location filename="../../RabbitCommonTools.cpp" line="546"/>
         <source>    - Configure path: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../RabbitCommonTools.cpp" line="535"/>
-        <location filename="../../RabbitCommonTools.cpp" line="546"/>
+        <location filename="../../RabbitCommonTools.cpp" line="547"/>
         <source>    - Configure file: </source>
         <translation type="unfinished"></translation>
     </message>
@@ -1881,165 +1881,170 @@ You can read files up to %1 MB.</source>
     </message>
     <message>
         <location filename="../../RabbitCommonTools.cpp" line="537"/>
-        <source>    - Log path: </source>
+        <source>Temporary path:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../RabbitCommonTools.cpp" line="538"/>
-        <location filename="../../RabbitCommonTools.cpp" line="547"/>
-        <source>    - Data path: </source>
+        <source>    - Log path: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../RabbitCommonTools.cpp" line="539"/>
-        <source>    - Icons path: </source>
+        <location filename="../../RabbitCommonTools.cpp" line="548"/>
+        <source>    - Data path: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../RabbitCommonTools.cpp" line="540"/>
-        <location filename="../../RabbitCommonTools.cpp" line="549"/>
-        <source>    - Database path: </source>
+        <source>    - Icons path: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../RabbitCommonTools.cpp" line="541"/>
         <location filename="../../RabbitCommonTools.cpp" line="550"/>
-        <source>    - Database file: </source>
+        <source>    - Database path: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../RabbitCommonTools.cpp" line="542"/>
-        <source>    - Plugins path: </source>
+        <location filename="../../RabbitCommonTools.cpp" line="551"/>
+        <source>    - Database file: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../RabbitCommonTools.cpp" line="543"/>
-        <source>  - User folders and files: </source>
+        <source>    - Plugins path: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../../RabbitCommonTools.cpp" line="544"/>
+        <source>  - User folders and files: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../RabbitCommonTools.cpp" line="545"/>
         <source>    - Documents path: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../RabbitCommonTools.cpp" line="548"/>
+        <location filename="../../RabbitCommonTools.cpp" line="549"/>
         <source>    - Image path: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../RabbitCommonTools.cpp" line="552"/>
+        <location filename="../../RabbitCommonTools.cpp" line="553"/>
         <source>- Dependent libraries:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../RabbitCommonTools.cpp" line="553"/>
+        <location filename="../../RabbitCommonTools.cpp" line="554"/>
         <source>  - OpenSSL:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../RabbitCommonTools.cpp" line="555"/>
-        <location filename="../../RabbitCommonTools.cpp" line="561"/>
-        <location filename="../../RabbitCommonTools.cpp" line="566"/>
+        <location filename="../../RabbitCommonTools.cpp" line="556"/>
+        <location filename="../../RabbitCommonTools.cpp" line="562"/>
+        <location filename="../../RabbitCommonTools.cpp" line="567"/>
         <source>Build Version: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../RabbitCommonTools.cpp" line="556"/>
+        <location filename="../../RabbitCommonTools.cpp" line="557"/>
         <source>Runtime Version: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../RabbitCommonTools.cpp" line="563"/>
+        <location filename="../../RabbitCommonTools.cpp" line="564"/>
         <source>Installed Version: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../RabbitCommonTools.cpp" line="568"/>
+        <location filename="../../RabbitCommonTools.cpp" line="569"/>
         <source>Don&apos;t install OPENSSL dynamic library. Please install it</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../RabbitCommonTools.cpp" line="572"/>
+        <location filename="../../RabbitCommonTools.cpp" line="573"/>
         <source>  - StackWalker</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../RabbitCommonTools.cpp" line="575"/>
+        <location filename="../../RabbitCommonTools.cpp" line="576"/>
         <source>  - cmark-gfm</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../RabbitCommonTools.cpp" line="577"/>
+        <location filename="../../RabbitCommonTools.cpp" line="578"/>
         <source>  - cmark</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../RabbitCommonTools.cpp" line="1308"/>
-        <location filename="../../RabbitCommonTools.cpp" line="1319"/>
-        <location filename="../../RabbitCommonTools.cpp" line="1322"/>
+        <location filename="../../RabbitCommonTools.cpp" line="1309"/>
+        <location filename="../../RabbitCommonTools.cpp" line="1320"/>
+        <location filename="../../RabbitCommonTools.cpp" line="1323"/>
         <source>Style</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../RabbitCommonTools.cpp" line="1333"/>
-        <location filename="../../RabbitCommonTools.cpp" line="1335"/>
+        <location filename="../../RabbitCommonTools.cpp" line="1334"/>
+        <location filename="../../RabbitCommonTools.cpp" line="1336"/>
         <source>Log</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../RabbitCommonTools.cpp" line="1338"/>
+        <location filename="../../RabbitCommonTools.cpp" line="1339"/>
         <source>Settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../RabbitCommonTools.cpp" line="1344"/>
+        <location filename="../../RabbitCommonTools.cpp" line="1345"/>
         <source>Open Log configure file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../RabbitCommonTools.cpp" line="1348"/>
+        <location filename="../../RabbitCommonTools.cpp" line="1349"/>
         <source>Open Log file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../RabbitCommonTools.cpp" line="1352"/>
+        <location filename="../../RabbitCommonTools.cpp" line="1353"/>
         <source>Open Log folder</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../RabbitCommonTools.cpp" line="1367"/>
-        <location filename="../../RabbitCommonTools.cpp" line="1369"/>
+        <location filename="../../RabbitCommonTools.cpp" line="1368"/>
+        <location filename="../../RabbitCommonTools.cpp" line="1370"/>
         <source>Log dock</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../RabbitCommonTools.cpp" line="1377"/>
+        <location filename="../../RabbitCommonTools.cpp" line="1378"/>
         <source>Copy log file path to clipboard</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../RabbitCommonTools.cpp" line="1381"/>
+        <location filename="../../RabbitCommonTools.cpp" line="1382"/>
         <source>Copy log folder to clipboard</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../RabbitCommonTools.cpp" line="1592"/>
+        <location filename="../../RabbitCommonTools.cpp" line="1593"/>
         <source>B</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../RabbitCommonTools.cpp" line="1594"/>
+        <location filename="../../RabbitCommonTools.cpp" line="1595"/>
         <source>KB</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../RabbitCommonTools.cpp" line="1596"/>
+        <location filename="../../RabbitCommonTools.cpp" line="1597"/>
         <source>MB</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../RabbitCommonTools.cpp" line="1598"/>
+        <location filename="../../RabbitCommonTools.cpp" line="1599"/>
         <source>GB</source>
         <translation type="unfinished"></translation>
     </message>
