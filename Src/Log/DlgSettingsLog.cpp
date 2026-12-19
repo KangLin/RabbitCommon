@@ -5,13 +5,13 @@
 #include <QMessageBox>
 #include <QLoggingCategory>
 
-#include "DlgSettings.h"
-#include "ui_DlgSettings.h"
+#include "DlgSettingsLog.h"
+#include "ui_DlgSettingsLog.h"
 
 static Q_LOGGING_CATEGORY(log, "RabbitCommon.DlgSettings")
-CDlgSettings::CDlgSettings(RabbitCommon::CParameterLog *pPara, QWidget *parent) :
+CDlgSettingsLog::CDlgSettingsLog(RabbitCommon::CParameterLog *pPara, QWidget *parent) :
     QDialog(parent),
-    ui(new Ui::CDlgSettings),
+    ui(new Ui::CDlgSettingsLog),
     m_pPara(pPara)
 {
     ui->setupUi(this);
@@ -20,12 +20,12 @@ CDlgSettings::CDlgSettings(RabbitCommon::CParameterLog *pPara, QWidget *parent) 
     ui->cbOpenFile->setChecked(m_pPara->GetOpenFileWithSystemProgram());
 }
 
-CDlgSettings::~CDlgSettings()
+CDlgSettingsLog::~CDlgSettingsLog()
 {
     delete ui;
 }
 
-void CDlgSettings::on_leInclude_editingFinished()
+void CDlgSettingsLog::on_leInclude_editingFinished()
 {
     QRegularExpression r(ui->leInclude->text());
     if(r.isValid())
@@ -36,7 +36,7 @@ void CDlgSettings::on_leInclude_editingFinished()
     QMessageBox::critical(this, tr("Error"), szMsg);
 }
 
-void CDlgSettings::on_leExclude_editingFinished()
+void CDlgSettingsLog::on_leExclude_editingFinished()
 {
     QRegularExpression r(ui->leExclude->text());
     if(r.isValid())
@@ -47,7 +47,7 @@ void CDlgSettings::on_leExclude_editingFinished()
     QMessageBox::critical(this, tr("Error"), szMsg);
 }
 
-void CDlgSettings::accept()
+void CDlgSettingsLog::accept()
 {
     m_pPara->SetFilterInclude(ui->leInclude->text());
     m_pPara->SetFilterExclude(ui->leExclude->text());

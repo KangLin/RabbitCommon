@@ -17,7 +17,7 @@
 #include <QLoggingCategory>
 
 #ifdef HAVE_RABBITCOMMON_GUI
-    #include "DlgSettings.h"
+    #include "DlgSettingsLog.h"
     #include <QDesktopServices>
     #include <QMessageBox>
     #include <QClipboard>
@@ -690,7 +690,7 @@ void CopyLogFolderToClipboard()
 
 int CLog::OpenSettingsDialog(QWidget* parent)
 {
-    CDlgSettings dlg(&m_Parameters, parent);
+    CDlgSettingsLog dlg(&m_Parameters, parent);
     int nRet = RC_SHOW_WINDOW(&dlg);
     if(QDialog::Accepted == nRet) {
         g_reInclude = QRegularExpression(m_Parameters.GetFilterInclude());

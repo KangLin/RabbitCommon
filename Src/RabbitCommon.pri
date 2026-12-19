@@ -49,7 +49,7 @@ DEFINES *= QT_MESSAGELOGCONTEXT
         $$PWD/FileBrowser/FileBroserTreeView.cpp \
         $$PWD/FileBrowser/UndoCommand.cpp \
         $$PWD/Log/DockDebugLog.cpp \
-        $$PWD/Log/DlgSettings.cpp \
+        $$PWD/Log/DlgSettingsLog.cpp \
         $$PWD/Log/DlgEdit.cpp \
         $$PWD/Log/ParameterLog.cpp \
         $$PWD/Multimedia/FrmMediaDevices.cpp
@@ -65,14 +65,14 @@ DEFINES *= QT_MESSAGELOGCONTEXT
         $$PWD/Log/DockDebugLog.h \
         $$PWD/FileBrowser/FileBroserTreeView.h \
         $$PWD/FileBrowser/UndoCommand.h \
-        $$PWD/Log/DlgSettings.h \
+        $$PWD/Log/DlgSettingsLog.h \
         $$PWD/Log/DlgEdit.h \
         $$PWD/Log/ParameterLog.h
     INCLUDEPATH += $$PWD/Style $$PWD/DockFolderBrowser $$PWD/FileBrowser $$PWD/Multimedia
     FORMS += $$PWD/Style/FrmStyle.ui \
        $$PWD/DockFolderBrowser/DockFolderBrowser.ui \
        $$PWD/Log/DockDebugLog.ui \
-       $$PWD/Log/DlgSettings.ui \
+       $$PWD/Log/DlgSettingsLog.ui \
        $$PWD/Log/DlgEdit.ui
 
     !equals(BUILD_UPDATE, "OFF"){

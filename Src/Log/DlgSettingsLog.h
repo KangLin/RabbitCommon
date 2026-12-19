@@ -7,28 +7,28 @@
 #include "ParameterLog.h"
 
 namespace Ui {
-class CDlgSettings;
+class CDlgSettingsLog;
 }
 
 /*!
  * \brief Set filter dialog
  * \ingroup INTERNAL_API
  */
-class CDlgSettings : public QDialog
+class CDlgSettingsLog : public QDialog
 {
     Q_OBJECT
     
 public:
-    explicit CDlgSettings(RabbitCommon::CParameterLog* pPara,
+    explicit CDlgSettingsLog(RabbitCommon::CParameterLog* pPara,
                            QWidget *parent = nullptr);
-    ~CDlgSettings();
+    ~CDlgSettingsLog();
 
 private slots:    
     void on_leInclude_editingFinished();
     void on_leExclude_editingFinished();
 
 private:
-    Ui::CDlgSettings *ui;
+    Ui::CDlgSettingsLog *ui;
     RabbitCommon::CParameterLog* m_pPara;
     // QDialog interface
 public slots:

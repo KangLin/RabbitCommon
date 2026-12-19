@@ -84,7 +84,7 @@ if(WITH_GUI)
     list(APPEND RABBITCOMMON_HEAD_FILES
         Style/Style.h
         Log/DockDebugLog.h
-        Log/DlgSettings.h
+        Log/DlgSettingsLog.h
         Log/DlgEdit.h
         Log/ParameterLog.h
         FileBrowser/FileBroserTreeView.h
@@ -100,7 +100,7 @@ if(WITH_GUI)
         FileBrowser/FileBroserTreeView.cpp
         FileBrowser/UndoCommand.cpp
         Log/DockDebugLog.cpp
-        Log/DlgSettings.cpp
+        Log/DlgSettingsLog.cpp
         Log/DlgEdit.cpp
         Log/ParameterLog.cpp
         )
@@ -108,7 +108,7 @@ if(WITH_GUI)
         Style/FrmStyle.ui
         DockFolderBrowser/DockFolderBrowser.ui
         Log/DockDebugLog.ui
-        Log/DlgSettings.ui
+        Log/DlgSettingsLog.ui
         Log/DlgEdit.ui
         )
     list(APPEND RABBITCOMMON_INCLUDE_DIRS
