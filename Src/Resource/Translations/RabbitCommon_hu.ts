@@ -175,45 +175,45 @@
     </message>
 </context>
 <context>
-    <name>CDlgSettings</name>
+    <name>CDlgSettingsLog</name>
     <message>
-        <location filename="../../Log/DlgSettings.ui" line="14"/>
+        <location filename="../../Log/DlgSettingsLog.ui" line="14"/>
         <source>Log settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../Log/DlgSettings.ui" line="23"/>
+        <location filename="../../Log/DlgSettingsLog.ui" line="23"/>
         <source>Filter</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../Log/DlgSettings.ui" line="29"/>
+        <location filename="../../Log/DlgSettingsLog.ui" line="29"/>
         <source>Include the following(Regular expressions are supported):</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../Log/DlgSettings.ui" line="39"/>
+        <location filename="../../Log/DlgSettingsLog.ui" line="39"/>
         <source>Exclude the following(Regular expressions are supported):</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../Log/DlgSettings.ui" line="75"/>
+        <location filename="../../Log/DlgSettingsLog.ui" line="75"/>
         <source>Open with the system&apos;s default program</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../Log/DlgSettings.cpp" line="34"/>
+        <location filename="../../Log/DlgSettingsLog.cpp" line="34"/>
         <source>Filter of include is error: </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../Log/DlgSettings.cpp" line="36"/>
-        <location filename="../../Log/DlgSettings.cpp" line="47"/>
+        <location filename="../../Log/DlgSettingsLog.cpp" line="36"/>
+        <location filename="../../Log/DlgSettingsLog.cpp" line="47"/>
         <source>Error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../Log/DlgSettings.cpp" line="45"/>
+        <location filename="../../Log/DlgSettingsLog.cpp" line="45"/>
         <source>Filter of exclude is error: </source>
         <translation type="unfinished"></translation>
     </message>
@@ -1543,21 +1543,28 @@ You can read files up to %1 MB.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../AdminAuthoriser/adminauthorization_x11.cpp" line="207"/>
-        <location filename="../../AdminAuthoriser/adminauthorization_x11.cpp" line="244"/>
-        <source>Critical</source>
+        <location filename="../../CoreDump/QMiniDumper.cpp" line="243"/>
+        <source>Application Error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../AdminAuthoriser/adminauthorization_x11.cpp" line="215"/>
-        <source>AdminAuthorization</source>
-        <comment>Enter Password</comment>
+        <location filename="../../CoreDump/QMiniDumper.cpp" line="245"/>
+        <source>I&apos;m Sorry, Application is Crash!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../AdminAuthoriser/adminauthorization_x11.cpp" line="217"/>
-        <source>AdminAuthorization</source>
-        <comment>Enter your root password to run the program:</comment>
+        <location filename="../../CoreDump/QMiniDumper.cpp" line="246"/>
+        <source>Current path: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../CoreDump/QMiniDumper.cpp" line="248"/>
+        <source>Dump file: </source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../CoreDump/QMiniDumper.cpp" line="250"/>
+        <source>Log file: </source>
         <translation type="unfinished"></translation>
     </message>
 </context>

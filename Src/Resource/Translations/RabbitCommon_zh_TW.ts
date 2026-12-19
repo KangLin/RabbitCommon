@@ -175,45 +175,45 @@
     </message>
 </context>
 <context>
-    <name>CDlgSettings</name>
+    <name>CDlgSettingsLog</name>
     <message>
-        <location filename="../../Log/DlgSettings.ui" line="14"/>
+        <location filename="../../Log/DlgSettingsLog.ui" line="14"/>
         <source>Log settings</source>
         <translation>日誌設置</translation>
     </message>
     <message>
-        <location filename="../../Log/DlgSettings.ui" line="23"/>
+        <location filename="../../Log/DlgSettingsLog.ui" line="23"/>
         <source>Filter</source>
         <translation>過濾器</translation>
     </message>
     <message>
-        <location filename="../../Log/DlgSettings.ui" line="29"/>
+        <location filename="../../Log/DlgSettingsLog.ui" line="29"/>
         <source>Include the following(Regular expressions are supported):</source>
         <translation>包括下面內容（支持正則表達式）</translation>
     </message>
     <message>
-        <location filename="../../Log/DlgSettings.ui" line="39"/>
+        <location filename="../../Log/DlgSettingsLog.ui" line="39"/>
         <source>Exclude the following(Regular expressions are supported):</source>
         <translation>排除下面內容（支持正則表達式）</translation>
     </message>
     <message>
-        <location filename="../../Log/DlgSettings.ui" line="75"/>
+        <location filename="../../Log/DlgSettingsLog.ui" line="75"/>
         <source>Open with the system&apos;s default program</source>
         <translation>使用系統默認程序打開</translation>
     </message>
     <message>
-        <location filename="../../Log/DlgSettings.cpp" line="34"/>
+        <location filename="../../Log/DlgSettingsLog.cpp" line="34"/>
         <source>Filter of include is error: </source>
         <translation>過濾器包含表達式錯誤：</translation>
     </message>
     <message>
-        <location filename="../../Log/DlgSettings.cpp" line="36"/>
-        <location filename="../../Log/DlgSettings.cpp" line="47"/>
+        <location filename="../../Log/DlgSettingsLog.cpp" line="36"/>
+        <location filename="../../Log/DlgSettingsLog.cpp" line="47"/>
         <source>Error</source>
         <translation>錯誤</translation>
     </message>
     <message>
-        <location filename="../../Log/DlgSettings.cpp" line="45"/>
+        <location filename="../../Log/DlgSettingsLog.cpp" line="45"/>
         <source>Filter of exclude is error: </source>
         <translation>過濾器排除表達式錯誤：</translation>
     </message>
@@ -1556,24 +1556,29 @@ You can read files up to %1 MB.</source>
         <translation>打開日誌文件</translation>
     </message>
     <message>
+        <location filename="../../CoreDump/QMiniDumper.cpp" line="243"/>
         <source>Application Error</source>
-        <translation type="vanished">應用錯誤</translation>
+        <translation>應用錯誤</translation>
     </message>
     <message>
+        <location filename="../../CoreDump/QMiniDumper.cpp" line="245"/>
         <source>I&apos;m Sorry, Application is Crash!</source>
-        <translation type="vanished">應用崩潰！</translation>
+        <translation>應用崩潰！</translation>
     </message>
     <message>
+        <location filename="../../CoreDump/QMiniDumper.cpp" line="246"/>
         <source>Current path: </source>
-        <translation type="vanished">錄前目錄：</translation>
+        <translation>錄前目錄：</translation>
     </message>
     <message>
+        <location filename="../../CoreDump/QMiniDumper.cpp" line="248"/>
         <source>Dump file: </source>
-        <translation type="vanished">崩潰文件：</translation>
+        <translation>崩潰文件：</translation>
     </message>
     <message>
+        <location filename="../../CoreDump/QMiniDumper.cpp" line="250"/>
         <source>Log file: </source>
-        <translation type="vanished">日誌文件：</translation>
+        <translation>日誌文件：</translation>
     </message>
     <message>
         <location filename="../../Log/Log.cpp" line="576"/>
@@ -1616,22 +1621,18 @@ You can read files up to %1 MB.</source>
         <translation>打開內核崩潰文件夾</translation>
     </message>
     <message>
-        <location filename="../../AdminAuthoriser/adminauthorization_x11.cpp" line="207"/>
-        <location filename="../../AdminAuthoriser/adminauthorization_x11.cpp" line="244"/>
         <source>Critical</source>
-        <translation>錯誤</translation>
+        <translation type="vanished">錯誤</translation>
     </message>
     <message>
-        <location filename="../../AdminAuthoriser/adminauthorization_x11.cpp" line="215"/>
         <source>AdminAuthorization</source>
         <comment>Enter Password</comment>
-        <translation>輸入密碼</translation>
+        <translation type="vanished">輸入密碼</translation>
     </message>
     <message>
-        <location filename="../../AdminAuthoriser/adminauthorization_x11.cpp" line="217"/>
         <source>AdminAuthorization</source>
         <comment>Enter your root password to run the program:</comment>
-        <translation>輸入 root 密碼運行程序：</translation>
+        <translation type="vanished">輸入 root 密碼運行程序：</translation>
     </message>
 </context>
 <context>
